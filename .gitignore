@@ -1,0 +1,15 @@
+# Third-party clones (each is its own upstream git repo)
+repos/
+
+# Installed agent skill packages (pulled via `skills add`, not our content)
+.agents/
+skills-lock.json
+AXI-Vault/.agents/
+AXI-Vault/skills-lock.json
+
+# Obsidian per-machine UI state + downloaded third-party themes
+AXI-Vault/.obsidian/workspace.json
+AXI-Vault/.obsidian/themes/
+
+# macOS
+.DS_Store
